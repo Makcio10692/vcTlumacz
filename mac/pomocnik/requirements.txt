@@ -1,0 +1,8 @@
+mlx-whisper
+ctranslate2
+transformers
+sentencepiece
+torch          # potrzebny tylko do jednorazowej konwersji NLLB do CTranslate2 (i przez mlx-whisper)
+sounddevice
+numpy
+scipy

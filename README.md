@@ -3,6 +3,8 @@
 Napisy z tłumaczeniem na polski tego, co mówią inni na kanale głosowym Discorda.
 Wszystko działa lokalnie, na karcie graficznej: Whisper (`turbo`) rozpoznaje mowę, a NLLB-200 1.3B tłumaczy.
 
+> **Mac z M1–M4?** Zobacz [mac/README.md](mac/README.md). To osobny pomocnik (MLX + BlackHole) z tą samą wtyczką.
+
 ## Jak to działa
 
 ```

@@ -2,8 +2,8 @@
 /Vencord/
 
 # środowisko Pythona i modele (kilka GB)
-pomocnik/.venv/
-pomocnik/modele/
+**/pomocnik/.venv/
+**/pomocnik/modele/
 __pycache__/
 *.pyc
 
