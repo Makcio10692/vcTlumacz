@@ -1,0 +1,9 @@
+# PyTorch z CUDA instaluj osobno (patrz README):
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+openai-whisper
+transformers
+sentencepiece
+ctranslate2
+pyaudiowpatch
+numpy
+scipy

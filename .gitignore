@@ -1,0 +1,10 @@
+# źródła Vencorda – osobne repo, klonowane podczas instalacji
+/Vencord/
+
+# środowisko Pythona i modele (kilka GB)
+pomocnik/.venv/
+pomocnik/modele/
+__pycache__/
+*.pyc
+
+*.wav
